@@ -1,0 +1,8 @@
+2026-11-26 18:46:50,294 - INFO - ETL Pipeline Started
+2026-11-26 18:46:50,295 - INFO - Starting data extraction
+2026-11-26 18:46:50,302 - INFO - Data extraction completed
+2026-11-26 18:46:50,302 - INFO - Starting data transformation
+2026-11-26 18:46:50,320 - INFO - Data transformation completed
+2026-11-26 18:46:50,320 - INFO - Starting database loading
+2026-11-26 18:46:50,341 - INFO - Data loading completed
+2026-11-26 18:46:50,341 - INFO - ETL Pipeline Completed Successfully

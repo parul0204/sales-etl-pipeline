@@ -1,0 +1,4 @@
+order_id,order_date,customer_id,product_id,quantity,unit_price,discount,region,payment_method
+1016,2025-05-21,45.0,101,-5,1443,0.1,South,UPI
+1021,2025-05-28,191.0,111,9,-100,0.2,West,Debit Card
+1026,,133.0,117,1,964,0.2,South,Credit Card
